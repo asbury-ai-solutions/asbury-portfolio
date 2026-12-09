@@ -1,17 +1,5 @@
 # Asbury CRM
 
-**What it is.** An installable CRM dashboard: a FastAPI app packaged as a
-checksummed installable payload, with backup/doctor/launch tooling and a
-Plaud → CRM sync integration.
+A team can move a deal across a shared board, keep the contact history with it, and turn a quote into an invoice. A separate desktop edition keeps a single user’s workspace on their own machine.
 
-**Stack.** Python, FastAPI, `install.py`/`install.sh`, `backup.sh`/`doctor.sh`/`launch.sh`,
-SHA256SUMS manifest, integrations.
-
-**What it demonstrates.**
-- Product packaging and shipping discipline (checksummed, installable payload).
-- Ops/self-check tooling (backup, doctor).
-- Data-source integration (Plaud sync).
-
-**Status.** Built; internal/operational tooling.
-
-**Source.** `~/projects/asbury-crm/`.
+The server edition includes role-based access, quote line items, and activity records. The desktop and shared editions have separate installation guides.

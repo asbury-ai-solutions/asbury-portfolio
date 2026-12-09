@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1510">
+  <meta name="description" content="Explore Asbury Solutions software for business calls, website visibility, dealership operations, and document processing.">
+  <title>Product portfolio · Asbury Solutions</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <a href="#top" class="brand" aria-label="Asbury AI Solutions, back to top">
+        <svg viewBox="0 0 38 38" aria-hidden="true"><path d="M3 32 15 5h8l12 27h-8l-2.3-6H13L11 32H3Zm12.5-12h7.8L19.1 10 15.5 20Z" fill="currentColor"/><path d="M27 5h8v8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span>ASBURY <small>AI SOLUTIONS</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#featured">Featured</a>
+        <a href="#projects">Project index</a>
+        <a class="contact-link" href="mailto:peterbyrnes@asburyaisolutions.com">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="rule"></span> Engineering portfolio</p>
+          <h1 id="hero-title">The Asbury<br><em>portfolio.</em></h1>
+          <p class="intro">Software built in Asbury Park, New Jersey. Explore the tools behind a business call, a parts counter, and the paperwork that follows.</p>
+          <a class="primary" href="#projects">Explore the projects <span aria-hidden="true">↓</span></a>
+        </div>
+        <img class="hero-art" src="assets/system-stack.webp" alt="" width="1152" height="768" fetchpriority="high">
+      </div>
+    </section>
+    <section id="featured" class="section wrap" aria-labelledby="featured-title">
+      <p class="eyebrow dark"><span class="rule"></span> Public product pages</p>
+      <h2 id="featured-title">Featured products</h2>
+      <div class="features">
+        <article class="feature answers">
+          <div class="instrument" aria-hidden="true">
+            <span>Voice / message capture</span>
+            <div class="wave"></div>
+          </div>
+          <div class="feature-copy">
+            <h3>Asbury Answers</h3>
+            <p>An AI receptionist takes the call, confirms the callback details, and leaves your team a message to act on.</p>
+            <a href="https://asburyaisolutions.com/products/answers/">Explore Answers <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="feature visibility">
+          <div class="instrument" aria-hidden="true">
+            <span>Web / site assessment</span>
+            <div class="radar"><i></i><b></b></div>
+          </div>
+          <div class="feature-copy">
+            <h3>Asbury Visibility</h3>
+            <p>Enter a domain to see what search engines and AI tools can read. Each check includes page evidence and a suggested fix.</p>
+            <a href="https://asburyaisolutions.com/products/visibility/">Explore Visibility <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="projects" class="section index wrap" aria-labelledby="index-title">
+      <p class="eyebrow dark"><span class="rule"></span> Build notes</p>
+      <h2 id="index-title">Project index</h2>
+      <p class="section-intro">Open a project to see the workflow and the evidence behind it.</p>
+      <div class="filters" role="group" aria-label="Filter projects by field" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button type="button" data-filter="operations" aria-pressed="false">Business operations</button>
+        <button type="button" data-filter="automotive" aria-pressed="false">Automotive</button>
+        <button type="button" data-filter="documents" aria-pressed="false">Documents</button>
+      </div>
+      <p class="sr-only" id="result-count" role="status"></p>
+      <div class="project-list">
+        <details data-field="operations">
+          <summary><span class="project-name">Asbury CRM</span><span class="project-kind">Sales pipeline</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>A team can move a deal across a shared board, keep the contact history with it, and turn a quote into an invoice. A separate desktop edition keeps a single user’s workspace on their own machine.</p>
+            <p><strong>Build evidence.</strong> The server edition includes role-based access, quote line items, and activity records. The desktop and shared editions have separate installation guides.</p>
+          </div>
+        </details>
+        <details data-field="operations">
+          <summary><span class="project-name">Agentic OS</span><span class="project-kind">Agent orchestration</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>An operator can schedule tasks for software agents, keep a record of their work, and inspect the state of registered services.</p>
+            <p><strong>Build evidence.</strong> The self-hosted kernel exposes task and memory operations through a browser interface and the Model Context Protocol.</p>
+          </div>
+        </details>
+        <details data-field="automotive">
+          <summary><span class="project-name">PartsDesk</span><span class="project-kind">Parts inventory</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>A parts counter can receive a purchase order and update the quantity and cost on the shelf. Workstations share inventory across the local network, including when internet access is unavailable.</p>
+            <p><strong>Build evidence.</strong> Purchasing tests cover partial receipts, excess quantities, and how incoming stock changes average cost.</p>
+          </div>
+        </details>
+        <details data-field="automotive">
+          <summary><span class="project-name">Gold Horse Leasing</span><span class="project-kind">Commercial truck leasing</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>A shopper can compare trucks and estimate payments. The operator console follows the same unit through quoting, lease scheduling, and return.</p>
+            <p><strong>Build evidence.</strong> The fleet and quote screens are backed by lease calculations with worked examples for payments due at the start or end of a period.</p>
+          </div>
+        </details>
+        <details data-field="automotive">
+          <summary><span class="project-name">Asbury Dealership Rooftop OS</span><span class="project-kind">Dealership operations</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>Rooftop connects department views through a common history of dealership events. A service or parts desk can build its view from the same recorded activity.</p>
+            <p><strong>Build evidence.</strong> In development. The build includes an event catalog, replayable department views, and staff-screen tests with fixture data.</p>
+          </div>
+        </details>
+        <details data-field="automotive">
+          <summary><span class="project-name">OfferLane</span><span class="project-kind">Vehicle acquisition demo</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>A seller walks through describing a vehicle. A companion staff demo shows how a dealership could review and assign a lead.</p>
+            <p><strong>Build evidence.</strong> The demo uses fictional records. Edits stay in browser memory, and the walkthrough does not submit a vehicle for an offer.</p>
+          </div>
+        </details>
+        <details data-field="documents">
+          <summary><span class="project-name">Asbury Document Engine</span><span class="project-kind">Offline document extraction</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>Read a scan or PDF locally, locate the words behind an extracted field, and send conflicting values to a reviewer.</p>
+            <p><strong>Build evidence.</strong> The developer preview includes OCR cross-checks, page coordinates, and HTML review reports. Its documented validation covers Linux x64.</p>
+          </div>
+        </details>
+        <details data-field="documents">
+          <summary><span class="project-name">PermitPilot</span><span class="project-kind">Permit packet preparation</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>Prepare a New Jersey construction permit packet by mapping job and equipment information into forms and assembling the resulting PDF.</p>
+            <p><strong>Build evidence.</strong> The public project note describes the form-mapping workflow, equipment serial decoding, and PDF generation. <a href="https://github.com/asbury-ai-solutions/asbury-portfolio/blob/master/permitpilot/README.md">Public project note</a></p>
+          </div>
+        </details>
+        <details data-field="automotive">
+          <summary><span class="project-name">Trim Match</span><span class="project-kind">Vehicle trim comparison</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="project-body">
+            <p>Normalize vehicle trim records so a dealership can compare equipment on a consistent basis.</p>
+            <p><strong>Build evidence.</strong> The public project note documents the import pipeline, database schema, and comparison interface. <a href="https://github.com/asbury-ai-solutions/asbury-portfolio/blob/master/trim-match/README.md">Public project note</a></p>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <div><strong>Asbury Solutions</strong><p>Asbury AI Solutions LLC · Asbury Park, NJ</p></div>
+      <a href="https://asburyaisolutions.com/">Company site <span aria-hidden="true">↗</span></a>
+      <a href="mailto:peterbyrnes@asburyaisolutions.com">Email Peter <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # Quote-to-invoice
 
+*Portfolio archive · September 2026*
+
 **What it is.** A business-document automation engine that converts a service quote
 into an invoice — part of the Asbury dealership/service ops automation suite.
 
@@ -8,7 +10,3 @@ into an invoice — part of the Asbury dealership/service ops automation suite.
 **What it demonstrates.**
 - Business-document automation with a tested engine.
 - Clean package structure for a small, focused engine.
-
-**Status.** Built; internal tooling.
-
-**Source.** `~/projects/quote-to-invoice/`.
