@@ -1,5 +1,7 @@
 # Lead Engine
 
+*Portfolio archive · September 2026*
+
 **What it is.** An automated lead-generation pipeline for Monmouth County, NJ:
 car-buyer lead finding, a lead dashboard, and autopilot outreach — backed by a
 "Lead Truth Engine" Python package and an n8n daily workflow.
@@ -10,7 +12,3 @@ car-buyer lead finding, a lead dashboard, and autopilot outreach — backed by a
 - Lead-generation automation end to end (find → track → outreach).
 - Data-enrichment API integration (skip tracing).
 - CLI engineering with tests.
-
-**Status.** Operational pipeline (internal use).
-
-**Source.** `~/projects/lead-truth-engine/` (package), `~/projects/org-arch-migration/n8n/workflow-exports/Lead_Engine_Daily_Monmouth.json`.

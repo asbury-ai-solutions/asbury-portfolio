@@ -1,5 +1,7 @@
 # Local opportunity engine
 
+*Portfolio archive · September 2026*
+
 **What it is.** A local-opportunity scoring engine that surfaces local business
 opportunities (home services / automotive), with a web API and templates.
 
@@ -8,7 +10,3 @@ opportunities (home services / automotive), with a web API and templates.
 **What it demonstrates.**
 - Opportunity-scoring logic as a tested engine.
 - A web surface (API + templates) on top of the engine.
-
-**Status.** Built; internal tooling.
-
-**Source.** `~/projects/local-opportunity-engine/` (`loe/`, `web/`, `tests/`).
