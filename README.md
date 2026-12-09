@@ -4,6 +4,8 @@ Asbury AI Solutions LLC builds software in Asbury Park, New Jersey. This portfol
 
 ![Desktop portfolio preview](review/desktop.webp)
 
+[Watch the 20-second portfolio film (MP4)](site/assets/asbury-portfolio-film.mp4)
+
 ## Featured products
 
 - [Asbury Answers](https://asburyaisolutions.com/products/answers/) answers a business line, confirms callback details, and passes the message to the team.
